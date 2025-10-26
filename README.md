@@ -7,9 +7,12 @@
 
 ## Projeto
 
-- Node `22.21.0` (ver `.nvmrc`)
+- Node `22.21.0` (ver `.nvmrc`) (instalado utilizando `nvm`, ver `nvm install`)
 - PNPM `10.19.0`
--
+
+Para instalar o Node na versão correta do projeto, utilizamos o `nvm`. Necessário estar instalado - ou simplesmente baixar e instalar a versão LTS do Node atualmente.
+
+Para instalar as bibliotecas, basta rodar `pnpm i`.
 
 ## Padrões
 
