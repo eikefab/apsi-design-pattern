@@ -1,0 +1,9 @@
+import "./singleton/tests.js";
+import "./factory/tests.js";
+import "./adapter/tests.js";
+import "./decorator/tests.js";
+import "./facade/tests.js";
+import "./observer/tests.js";
+import "./strategy/tests.js";
+import "./chain/tests.js";
+import "./template/tests.js";

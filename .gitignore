@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+
+CLAUDE.md
+.claude/
+PATTERNS_SUMMARY.md

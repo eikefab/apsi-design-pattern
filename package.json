@@ -1,0 +1,35 @@
+{
+  "name": "design-pattern",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node ./test.js",
+    "singleton": "node ./singleton/index.js",
+    "singleton:tests": "node ./singleton/tests.js",
+    "factory": "node ./factory/index.js",
+    "factory:tests": "node ./factory/tests.js",
+    "adapter": "node ./adapter/index.js",
+    "adapter:tests": "node ./adapter/tests.js",
+    "decorator": "node ./decorator/index.js",
+    "decorator:tests": "node ./decorator/tests.js",
+    "facade": "node ./facade/index.js",
+    "facade:tests": "node ./facade/tests.js",
+    "observer": "node ./observer/index.js",
+    "observer:tests": "node ./observer/tests.js",
+    "strategy": "node ./strategy/index.js",
+    "strategy:tests": "node ./strategy/tests.js",
+    "chain": "node ./chain/index.js",
+    "chain:tests": "node ./chain/tests.js",
+    "template": "node ./template/index.js",
+    "template:tests": "node ./template/tests.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
