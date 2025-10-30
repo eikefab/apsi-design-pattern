@@ -7,3 +7,4 @@ import "./observer/tests.js";
 import "./strategy/tests.js";
 import "./chain/tests.js";
 import "./template/tests.js";
+import "./projeto/tests.js";

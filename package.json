@@ -23,7 +23,9 @@
     "chain": "node ./chain/index.js",
     "chain:tests": "node ./chain/tests.js",
     "template": "node ./template/index.js",
-    "template:tests": "node ./template/tests.js"
+    "template:tests": "node ./template/tests.js",
+    "projeto": "node ./projeto/index.js",
+    "projeto:tests": "node ./projeto/tests.js"
   },
   "keywords": [],
   "author": "",

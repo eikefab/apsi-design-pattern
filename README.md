@@ -92,3 +92,19 @@ Para testar todos de uma só vez, basta rodar `pnpm run test`.
   - `POST /payment/process` - Processar pagamento
   - `GET /payment/methods` - Listar métodos de pagamento
 - Testes estão presentes em `template/tests.js`, para rodar-los, basta rodar `pnpm run template:tests`.
+
+### Projeto - E-commerce com Múltiplos Padrões
+
+- Inicialize o servidor com `pnpm run projeto`
+  - `POST /products` - Criar produto (Factory/Builder)
+  - `GET /products` - Listar produtos
+  - `POST /stock/subscribe` - Inscrever para notificações (Observer)
+  - `POST /stock/update` - Atualizar estoque
+  - `POST /cart/create` - Criar carrinho
+  - `POST /cart/add` - Adicionar item ao carrinho (Composite)
+  - `POST /cart/bundle` - Criar bundle (Composite)
+  - `GET /cart/:cartId` - Consultar carrinho
+  - `POST /shipping/calculate` - Calcular frete (Strategy)
+  - `POST /discount/calculate` - Calcular desconto (Strategy/Decorator)
+  - `POST /checkout` - Finalizar compra (Facade)
+- Testes estão presentes em `projeto/tests.js`, para rodar-los, basta rodar `pnpm run projeto:tests`.
